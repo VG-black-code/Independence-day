@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian National Symbols</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9933, #ffffff, #138808);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+          
+            
+        }
+        
+        .card-container {
+            position: relative;
+            width: 300px;
+            height: 400px;
+            perspective: 1000px;
+            margin: 50px;
+        }
+        
+        .card {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 1.2s ease-in-out;
+            transform: rotateY(0deg);
+        }
+        
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            background: white;
+        }
+        
+        .card-front {
+            transform: rotateY(0deg);
+        }
+        
+        .card-back {
+            transform: rotateY(180deg);
+        }
+        
+        .card-image {
+            height: 60%;
+            position: relative;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .card-content {
+            padding: 20px;
+            height: 40%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .card-desc {
+            font-size: 0.9rem;
+            color: #555;
+            text-align: center;
+        }
+        
+        .circle-bg {
+            position: absolute;
+            width: 150%;
+            height: 60px;
+            background: #ff9933;
+            border-radius: 30%;
+            bottom: -20px;
+            left: -25%;
+            z-index: 1;
+        }
+        
+        .card-tag {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #333;
+            z-index: 2;
+        }
+        
+        @keyframes rotate {
+            0%, 20% {
+                transform: rotateY(0deg);
+            }
+            25%, 45% {
+                transform: rotateY(180deg);
+            }
+            50%, 70% {
+                transform: rotateY(0deg);
+            }
+            75%, 95% {
+                transform: rotateY(180deg);
+            }
+            100% {
+                transform: rotateY(0deg);
+            }
+        }
+        
+        .card:hover {
+            animation: rotate 8s infinite ease-in-out;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+            max-width: 1400px;
+        }
+        
+        .header {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .flag-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 50px;
+            height: 30px;
+            background: linear-gradient(to bottom, #ff9933 33%, #ffffff 33% 66%, #138808 66%);
+            border-radius: 4px;
+            z-index: 2;
+        }
+        
+        .flag-badge::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 10px;
+            height: 10px;
+            background: #000080;
+            border-radius: 50%;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                gap: 20px;
+                padding: 20px;
+            }
+            
+            .card-container {
+                width: 280px;
+                height: 380px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Incredible India</h1>
+            <p>Explore the rich cultural heritage and national symbols of India</p>
+        </div>
+        
+        <!-- Tiger Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/180335f3-8b44-4d19-b890-e7874c2e33db.png" alt="Majestic Bengal tiger walking through tall grass in Ranthambore National Park, golden sunlight filtering through the trees" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">National Animal</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Royal Bengal Tiger</h3>
+                        <p class="card-desc">The majestic Bengal tiger, India's national animal, symbolizes power, strength and grace. Found in various habitats across the country.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4814c38f-d803-48b8-bd18-967c0540f0e3.png" alt="Close-up portrait of a Bengal tiger's face showing intricate stripe patterns with intense golden eyes staring directly" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About Bengal Tigers</h3>
+                        <p class="card-desc">India is home to over 70% of the world's tiger population. Each tiger's stripe pattern is unique, like human fingerprints.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Peacock Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f9401eb8-fbf5-49af-a8a4-e1ee920ecad2.png" alt="Magnificent Indian peacock displaying its iridescent blue and green tail feathers in full fan shape" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">National Bird</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Indian Peacock</h3>
+                        <p class="card-desc">The vibrant peacock, with its spectacular plumage, represents beauty, elegance and pride. Its dance inspired many classical art forms.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/499ee270-32db-45fd-92d7-4c22a475dd56.png" alt="Close-up of peacock feather eyes showing intricate blue-green patterns and shimmering details" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About Peacocks</h3>
+                        <p class="card-desc">Only males are called peacocks; females are peahens. Their iridescent colors come from microscopic crystal-like structures in the feathers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lotus Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7a9ed450-ef7d-4f25-8ddc-a4690c02ecaa.png" alt="Pink lotus flower floating on serene water with green leaves and morning sunlight reflections" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">National Flower</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Sacred Lotus</h3>
+                        <p class="card-desc">The lotus represents purity, divinity and knowledge in Indian culture. It blooms beautifully even in muddy waters.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/95acd4b9-a6e7-4d7f-8960-3eda39a18cde.png" alt="Close-up of lotus flower petals with water droplets showing perfect symmetry and delicate pink color gradient" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About Lotus</h3>
+                        <p class="card-desc">The lotus is thermogenic, capable of regulating its temperature like warm-blooded animals. It's a symbol of enlightenment in Buddhism.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Ganges Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9c9f9b57-c818-4777-9b99-735e3d961a8a.png" alt="Serene Ganges river at sunrise with temples along the banks and golden light reflecting on water" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">National River</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">The Holy Ganges</h3>
+                        <p class="card-desc">The Ganges is considered the most sacred river in India, sustaining millions along its banks and central to spiritual life.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4f9251a8-05d7-4a36-9648-2fb0578392cd.png" alt="Aerial view of Ganges river meandering through landscape with lush green fields and villages along its course" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About The Ganges</h3>
+                        <p class="card-desc">The Ganges basin is home to over 500 million people, making it one of the most densely populated areas in the world.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mango Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5a93bc84-3ee8-4063-ace7-b4060b1676e4.png" alt="Fresh ripe mangoes on a tree branch with green leaves, golden sunlight filtering through" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">National Fruit</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">King of Fruits</h3>
+                        <p class="card-desc">The mango symbolizes prosperity and sweetness in Indian culture. India produces over 40% of the world's mangoes.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e7741625-557f-4d6d-b5da-09746bad550c.png" alt="Variety of Indian mango types arranged beautifully including Alphonso, Dasheri, Langra and Chausa" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About Mangoes</h3>
+                        <p class="card-desc">India has over 1500 varieties of mangoes. Mango leaves are used as decoration in Indian weddings and festivals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Taj Mahal Card -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="flag-badge"></div>
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ebc32acc-84e7-41f5-8284-5a8b80d9cc1e.png" alt="Taj Mahal at sunrise with reflective pool in foreground, showcasing perfect symmetry and golden morning light" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Wonder of India</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Taj Mahal</h3>
+                        <p class="card-desc">The iconic white marble mausoleum, symbolizing eternal love and one of the New Seven Wonders of the World.</p>
+                    </div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/39847289-ab10-4760-a5c2-a6d4924ac388.png" alt="Close-up of intricate floral marble inlay work on Taj Mahal walls showcasing perfect craftsmanship" />
+                        <div class="circle-bg"></div>
+                        <div class="card-tag">Did You Know?</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">About Taj Mahal</h3>
+                        <p class="card-desc">Built by 20,000 artisans over 22 years. The white marble appears to change color depending on sunlight and moonlight.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card');
+            
+            // Set up automatic rotation for cards not being hovered
+            setInterval(() => {
+                cards.forEach(card => {
+                    if (!card.matches(':hover')) {
+                        if (!card.style.animation) {
+                            card.style.animation = 'rotate 8s infinite ease-in-out';
+                        }
+                    }
+                });
+            }, 2000);
+            
+            // Pause animation on hover for better user control
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.animation = 'none';
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.style.animation = 'rotate 8s infinite ease-in-out';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

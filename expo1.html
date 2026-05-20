@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Independence Day Celebration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Poppins:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-image: #f9f9f9;
+            color: #333;
+            overflow-x: hidden;
+            background-color: darkred;
+        }
+        .flip-card {
+            perspective: 1000px;
+            height: 300px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        .modal-content {
+            animation: modalOpen 0.4s;
+        }
+        @keyframes modalOpen {
+            from {opacity: 0; transform: translateY(-50px)}
+            to {opacity: 1; transform: translateY(0)}
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Introduction Section -->
+    
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-black-600">Indian Freedom Fighters</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <!-- Flip Card 1 -->
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                              <img src="https://img.freepik.com/premium-photo/illustration-jawaharlal-nehru-realistic_945369-8601.jpg?w=996" alt="Bhagat Singh">
+
+                            <h3 class="text-xl font-bold text-red">JAWAHARLAL NEHRU</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Jawaharlal Neheru</h3><br><br>
+                    <p>Jawaharlal Nehru was the first prime minister of India after it gained independence.</p>
+                                                          </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Flip Card 2 -->
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-wihite-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                            <img src="https://www.decodepedia.in/wp-content/uploads/2023/06/Tatya-Tope-freedom-fighter-e1685782515808.jpg" width="250" height="250" alt="Subhash Chandra Bose">
+
+                            <h3 class="text-xl font-bold text-black">TATYA TOPE</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Tatya Tope</h3><br>
+                    <p>Tatya Tope stands as an enduring symbol of the Indian Rebellion of 1857 and the struggle for independence</p>
+  
+                                                  </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Flip Card 3 -->
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                            <img src="https://wallpaperaccess.com/full/16277565.jpg" alt="Rani Lakshmibai">
+
+                            <h3 class="text-xl font-bold text-black">RANI LAXMIBAI</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Rani Lakshmibai</h3><br>
+                    <p>Queen of Jhansi who led rebellion against British during 1857 uprising.</p>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://www.shutterstock.com/image-vector/january-2023-chandra-shekhar-azad-260nw-2245922449.jpg" width="250" height="250" alt="Chandra Shekhar Azad">
+
+                            <h3 class="text-xl font-bold text-black">CHANDRASHEKAR AZAD</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Chandra Shekhar Azad</h3><br>
+                    <p>Revolutionary who reorganised Hindustan Republican Association.</p>
+                    
+                                      </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                                    <img src="https://www.shutterstock.com/image-vector/shivaram-hari-rajguru-indian-independence-260nw-2276565903.jpg" width="250" height="250" alt="Rajguru">
+
+                            <h3 class="text-xl font-bold text-black">SHIVARAM RAJGURU</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                 <h3 class="text-xl font-bold text-black">Shivaram Rajguru</h3><br>
+                    <p>He was a member of the Hindustan Socialist Republican Association, who wanted India to be free from British Raj by any means possible.</p>
+                   
+
+                                 </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                                                <img src="https://www.shutterstock.com/image-vector/freedom-fighter-national-hero-india-260nw-2276182727.jpg" width="250" height="250" alt="sukhdev">
+
+                            <h3 class="text-xl font-bold text-black">SUKHDEV THAPAR</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h1 class="text-xl font-bold text-black"> SUKHDEV THAPAR</h1><BR><BR>
+                                <p>Revolutionary who reorganised Hindustan Republican Association.</p>
+                                                           </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                                                <img src="https://www.beatoflife.in/wp-content/uploads/2024/04/WhatsApp-Image-2024-03-29-at-10.41.37-AM-1-1024x1024.jpeg" width="250" height="250" alt="Bankim Chandra Chatterjee">
+
+                            <h3 class="text-xl font-bold text-black">BANKMICHANDRA </h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                 <h3 class="text-xl font-bold text-black">Bankim Chandra Chatterjee</h3><br>
+                    <p>was an Indian Bengali novelist, poet, essayist and journalist.</p>
+                   
+                                 </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                                                <img src="https://i2.wp.com/hindupad.com/wp-content/uploads/Kittu-Chennamma-Rani.jpg?fit=479%2C488" width="250" height="250" alt="Kittur Chennamma">
+
+                            <h3 class="text-xl font-bold text-black">KITTURANI CHENNAMMA</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Kittur Chennamma</h3><br>
+                    <p>was the Indian Queen of Kittur, a former princely state in present-day Karnataka.</p>
+                   
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://www.beatoflife.in/wp-content/uploads/2022/04/WhatsApp-Image-2022-04-11-at-10.06.40-AM-1024x1024.jpeg" alt="Kasturba Gandhi">
+
+                            <h3 class="text-xl font-bold text-black">KASTURBA GANDHI</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                         <h3 class="text-xl font-bold text-black">Kasturba Gandhi</h3><BR>
+                    <p>was an Indian political activist who was involved in the Indian independence movement during British India.</p>
+                  
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://wallpapercave.com/wp/wp11580818.jpg" alt="Alluri Sitarama Raju">
+
+                            <h3 class="text-xl font-bold text-black">ALLURI SITARAMA</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                 <h3 class="text-xl font-bold text-black">Alluri Sitarama Raju</h3><BR>
+                    <p>was an Indian revolutionary who waged an armed rebellion against the British colonial rule in India.</p>
+                   
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://img.freepik.com/premium-photo/dr-babasaheb-ambedkar-jayanti_1194254-15.jpg" alt="B. R. Ambedkar">
+
+                            <h3 class="text-xl font-bold text-black">B.R. AMBEDKAR</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">B. R. Ambedkar</h3> <BR>
+                    <p>Revolutionary who reorganised Hindustan Republican Association.</p>
+                    
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://thekarmaatimees.in/wp-content/uploads/2025/01/4f2e5c695f06153db3f4a4b3a6be8548.jpg" width="250" height="250" alt="Gopal Krishna Gokhale">
+
+                            <h3 class="text-xl font-bold text-black">GOPALKRISHNA G</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Gopal Krishna Gokhale</h3><br>
+                    <p>Revolutionary who reorganised Hindustan Republican Association.</p>
+                    
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                    <img src="https://www.shutterstock.com/image-vector/vector-illustration-mangal-pandey-who-260nw-2337759753.jpg" alt="Mangal Pandey">
+
+                            <h3 class="text-xl font-bold text-black">MANGAL PANDEY</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                                <h3 class="text-xl font-bold text-black">Mangal Pandey</h3><BR>
+                    <p>India's First Freedom Fighter.</p>
+                    
+                               </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <!-- Flip Card 4 -->
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Tryst with Destiny Speech Modal -->
+    
+
+    <!-- Modal Script -->
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+        window.onclick = function(event) {
+            document.querySelectorAll('.modal').forEach(modal => {
+                if (event.target == modal) {
+                    modal.style.display = "none";
+                    document.body.style.overflow = "auto";
+                }
+            });
+        }
+    </script>
+</body>

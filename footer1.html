@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Independence Day Rotation Cards</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ff8a00, #afd7f2,#015f12);
+        }
+        
+        .container {
+            position: relative;
+            width: 100%;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* .carousel {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            transform-style: preserve-3d;
+            animation: rotate 30s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotateY(0deg);
+            }
+            to {
+                transform: rotateY(360deg);
+            }
+        } */
+                .carousel {
+            position: relative;
+            width: 300px;
+            height: 400px;
+            transform-style: preserve-3d;
+            animation: rotate 20s infinite linear;
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotateY(0deg);
+            }
+            to {
+                transform: rotateY(360deg);
+            }
+        }
+
+        .carousel:hover {
+            animation-play-state: paused;
+        }
+        
+        .card {
+            /* position: absolute;
+            width: 100%;
+            height: 100%;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.5s ease;
+            transform-style: preserve-3d;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; */
+                position: absolute;
+            width: 100%;
+            height: 100%;
+            /* background: linear-gradient(135deg, #1a1a2e, #16213e); */
+            border-radius: 15px;
+            /* overflow: hidden; */
+            /* box-shadow: 0 2px 40px rgba(0, 0, 0, 0.3); */
+            transition: all 0.5s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            backface-visibility: hidden;
+            /* border: 2px solid rgba(255, 255, 255, 0.1); */
+        }
+        
+        .card:nth-child(1) { transform: rotateY(0deg) translateZ(500px); }
+        .card:nth-child(2) { transform: rotateY(60deg) translateZ(500px); }
+        .card:nth-child(3) { transform: rotateY(120deg) translateZ(500px); }
+        .card:nth-child(4) { transform: rotateY(180deg) translateZ(500px); }
+        .card:nth-child(5) { transform: rotateY(240deg) translateZ(500px); }
+        .card:nth-child(6) { transform: rotateY(300deg) translateZ(500px); }
+        
+        
+        
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            z-index: 10;
+        }
+        
+        .card-image {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .card:hover .card-image img {
+            transform: scale(1.1);
+        }
+        
+        .card-content {
+            width: 100%;
+            height: 40%;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right, #d9a97a, #FFFFFF, #138808);
+            color: #000;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .card-desc {
+            font-size: 0.9rem;
+            color: #333;
+        }
+        
+        /* Card positions in 3D space */
+        .card:nth-child(1) {
+            transform: rotateY(0deg) translateZ(350px);
+            /* background-color: #FF9933; */
+        }
+        
+        .card:nth-child(2) {
+            transform: rotateY(60deg) translateZ(350px);
+            /* background-color: #FFFFFF; */
+        }
+        
+        .card:nth-child(3) {
+            transform: rotateY(120deg) translateZ(350px);
+            /* background-color: #138808; */
+        }
+        
+        .card:nth-child(4) {
+            transform: rotateY(180deg) translateZ(350px);
+            /* background-color: #FF9933; */
+        }
+        
+        .card:nth-child(5) {
+            transform: rotateY(240deg) translateZ(350px);
+            /* background-color: #FFFFFF; */
+        }
+        
+        .card:nth-child(6) {
+            transform: rotateY(300deg) translateZ(350px);
+            /* background-color: #138808; */
+        }
+        
+        .header {
+            position: absolute;
+            top: 20px;
+            color: rgb(76, 21, 1);
+            
+            text-align: center;
+            width: 100%;
+            z-index: 100;
+            
+          
+        
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .carousel {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .card {
+                transform: none;
+            }
+            
+            .card:nth-child(n) {
+                transform: none;
+                margin: 10px;
+                position: relative;
+            }
+            
+            .container {
+                height: auto;
+                flex-direction: column;
+                padding: 20px;
+            }
+            
+            .carousel {
+                animation: none;
+                display: flex;
+                flex-direction: column;
+                height: auto;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Celebrate Independence Day</h1>
+    </div>
+    
+    <div class="container">
+        <div class="carousel">
+            <div class="card">
+                <a href="https://drive.google.com/file/d/14sVgbSoq2Zk1ej6sT9z3QE6y257Cy7Bh/view?usp=sharing"><div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b142b8b5-10f4-4b46-9067-f43fababc2c2.png" alt="Historic moment of first Independence Day celebration with Nehru giving speech at Red Fort" class="w-full h-full object-cover">
+                </div></a>
+                <div class="card-content">
+                     
+                    <h3 class="text-xl font-bold">First Independence Day</h3>
+                    <div class="celebration-year">1947</div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <a href="https://drive.google.com/file/d/1GsYIr0-ep0tkIJJwRICLiuwPUQ7zaXIs/view?usp=sharing"><div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/77a049e9-5cd4-4729-9754-36d18bde161b.png" alt="First Republic Day parade at Rajpath showcasing India's military strength and cultural diversity" class="w-full h-full object-cover">
+                </div></a>
+                <div class="card-content">
+                    <h3 class="text-xl font-bold">First Republic Day</h3>
+                                        <div class="celebration-year" >1950</div>
+
+                   </div>
+            </div>
+            
+            <div class="card">
+                <a href="https://drive.google.com/file/d/13T8cd0s3dHRS9pSTQ8ZvmhCC6JB2lTkT/view?usp=sharing"><div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2a59deba-64c2-42b6-9b46-a577e25e4da4.png" alt="Spectacular military parade and cultural performances during 50th Independence Day celebrations" class="w-full h-full object-cover">
+                </div></a>
+                <div class="card-content">
+                    <h3 class="text-xl font-bold">Golden Jubilee</h3>
+                                        <div class="celebration-year">1997</div>
+
+                     </div>
+            </div>
+            
+            <div class="card">
+                 <a href="https://drive.google.com/file/d/16uvDzfO3ylUNxk4QxonAcmFN4iqHTqsc/view?usp=sharing"><div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1a90c551-0d88-4931-88cd-fd9592413e73.png" alt="Soldiers celebrating victory at Kargil with Indian flags after defeating Pakistani intruders" class="w-full h-full object-cover">
+                </div></a>
+                <div class="card-content">
+                    <h3 class="text-xl font-bold">Kargil Vijay Diwas</h3>
+                                        <div class="celebration-year">1999</div>
+
+                    </div>
+            </div>
+            
+            <div class="card">
+               <a href="https://drive.google.com/file/d/1exWL6W0FfZ7RdChCPmcLBVg2FRji6OmP/view?usp=sharing"> <div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/804a15ee-6be9-4e16-ba54-8c5b609802ea.png" alt="ISRO scientists celebrating successful Mars Orbiter Mission with Indian flags" class="w-full h-full object-cover">
+                </div></a>
+                <div class="card-content">
+                    <h3 class="text-xl font-bold">Mars Mission</h3>
+                                       <div class="celebration-year">2014</div>
+
+                    </div>
+            </div>
+            
+            <div class="card">
+               <A href="https://drive.google.com/file/d/1AbCG9CH22fCmQwifgEqmhAxQB8UrwglQ/view?usp=sharing">  <div class="card-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b64c2cfe-80c8-4b51-b02d-07802f4a75cc.png" alt="Grand celebration of Azadi Ka Amrit Mahotsav with colorful cultural performances and light decorations" class="w-full h-full object-cover">
+                </div></A>
+                <div class="card-content">
+                    <h3 class="text-xl font-bold">Azadi Ka Amrit Mahotsav</h3>
+                                        <div class="celebration-year">2022</div>
+
+                     </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Add interactivity to pause on click
+        document.querySelector('.carousel').addEventListener('click', function() {
+            this.style.animationPlayState = this.style.animationPlayState === 'paused' ? 'running' : 'paused';
+        });
+        
+        // Make cards responsive
+        window.addEventListener('resize', function() {
+            const container = document.querySelector('.container');
+            const carousel = document.querySelector('.carousel');
+            const cards = document.querySelectorAll('.card');
+            
+            if (window.innerWidth <= 768) {
+                // Mobile view - stack cards
+                carousel.style.height = 'auto';
+                cards.forEach(card => {
+                    card.style.transform = 'none';
+                    card.style.margin = '10px 0';
+                });
+            } else {
+                // Desktop view - 3D rotation
+                carousel.style.height = '300px';
+                cards.forEach((card, index) => {
+                    const angle = index * (360 / cards.length);
+                    card.style.transform = rotateY(${angle}deg) translateZ(350px);
+                    card.style.margin = '0';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

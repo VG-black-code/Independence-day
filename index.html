@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Independence Day | Tribute to Freedom Fighters</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  
+    <style>
+               :root {
+            --saffron: #FF9933;
+            --white: #FFFFFF;
+            --green: #138808;
+            --blue: #000080;
+            --gold: #FFD700;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            overflow-x: hidden;
+           /* eplore*/
+            justify-content: right;
+            align-items:right;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .tricolor-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(to bottom, 
+                #b3702c 38%, 
+                white 33%, white 76%, 
+                #138808 56%);
+            opacity: 0.1;
+        }
+     .chakra {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ashoka_Chakra.svg/1200px-Ashoka_Chakra.svg.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.12;
+    animation: spin 30s linear infinite;
+    z-index: -1;
+}
+        
+       @keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/29ed3917-4548-43f0-a8cb-d996da765fd0.png');
+            background-size: cover;
+            background-position: center;
+            min-height: 70vh;
+        }
+        
+        .freedom-fighter-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            
+        }
+        
+        .freedom-fighter-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .timeline-item:nth-child(odd) {
+            border-left: 3px solid #FF9933;
+        }
+        
+        .timeline-item:nth-child(even) {
+            border-right: 3px solid #138808;
+        }
+        
+       
+        .flag-logo::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 1px solid darkblue;
+            background-color: transparent;
+        }
+        
+        .national-anthem-player {
+            background: linear-gradient(135deg, #FF9933, #138808);
+        }
+           .national-anthem-container {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://i.pinimg.com/originals/1a/13/67/1a136787f7e093df7bd857694b63dba3.gif') center/cover no-repeat;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            margin: 4rem 0;
+        }
+        .word { 
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease-out;
+}
+.word.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.word.color-1 { color: #f97316; } /* Orange color */
+.word.color-2 { color: white; } /* White color */
+.word.color-3 { color: #22c55e; } /* Green color */
+        
+        .gallery-item {
+            transition: all 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        
+            body {
+            font-family: 'Teko', sans-serif;
+            background-color: rgba(255, 255, 255, 0.7);
+            margin: 0;
+            padding: 0;
+        }
+
+        .section-title {            
+  font-family: 'Hind Siliguri', sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    margin: 1rem 0;
+    position: relative;
+    display: inline-block;
+}
+ .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+}
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+    .divider {
+            height: 4px;
+            width: 40%;
+            margin: 0 0 30px 0;
+            background: linear-gradient(to right, orange, white, green);
+        }
+
+     
+
+        .slogan-slide {
+            position: absolute;
+            width: 60%;
+            text-align:center;
+            animation: slideInOut 20s infinite;
+            opacity: 0;
+        }
+
+        .slogan-slide:nth-child(1) { animation-delay: 0s; }
+        .slogan-slide:nth-child(2) { animation-delay: 4s; }
+        .slogan-slide:nth-child(3) { animation-delay: 8s; }
+        .slogan-slide:nth-child(4) { animation-delay: 12s; }
+        .slogan-slide:nth-child(5) { animation-delay: 16s; }
+
+        .slogan-text {
+            font-size: 1.5rem;
+            color: #1c0380; /* Blue color */
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .slogan-author {
+            font-size: 1.3rem;
+            color: #ff8f00; /* Orange color */
+            font-style: italic;
+            
+        }
+
+        @keyframes slideInOut {
+            0% {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            5% {
+                opacity: 1;
+            }
+            20%, 25% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+            30%, 100% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+        }
+         .celebration-card {
+            position: relative;
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .celebration-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .celebration-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            padding: 20px;
+            color: white;
+        }
+        
+        .celebration-year {
+            font-weight: 600;
+            color: var(--saffron);
+        }
+        
+
+        /* EXPLORE BUTTON*/
+.explore-button {
+            background: linear-gradient(90deg, #cc7231,#ffffff, #2d6f43);
+            text-decoration: none;
+            transition: all 0.5s ease;
+            color: rgb(33, 54, 174);
+            padding: 15px 30px;
+            border-radius: 50px; /* Pill shape */
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border: none; /* No border */
+            position: relative;
+            overflow: hidden; /* For the ripple effect */
+        }
+
+        .explore-button::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300%;
+            height: 300%;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            transition: transform 0.5s ease;
+            z-index: 0; /* Behind the text */
+        }
+
+        .explore-button:hover::after {
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .explore-button:hover {
+            transform: translateY(-3px); /* Lift effect */
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .explore-button:active {
+            transform: scale(30); /* Grows to full screen */
+            opacity: 0;
+            transition: all 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+            }
+        }
+
+        .explore-button span {
+            position: relative;
+            z-index: 1; /* Above the ripple effect */
+        }
+
+
+
+/* button for explore history */
+.button-container {
+            position: relative;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .premium-btn {
+            background: linear-gradient(90deg, #cc7231,#ffffff, #2d6f43);
+            text-decoration: none;
+            transition: all 0.5s ease;
+            color: rgb(27, 44, 139);
+            padding: 15px 30px;
+            border-radius: 50px; /* Pill shape */
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border: none; /* No border */
+            position: relative;
+            overflow: hidden; /* For the ripple effect */
+        }
+        .premium-btn:active {
+           transform: scale(0); /* Grows to full screen */
+            opacity: 0;
+            
+        }
+        @keyframes ripple {
+            to {
+                transform: scale(3);
+                opacity: 0;
+            }
+        }
+
+     
+        
+        .flag-animation {
+    margin: 2rem auto;
+    height: 150px;
+    width: 250px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px; /* Rounded corners */
+    background: rgba(255,255,255,0.25); /* Subtle transparent background */
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+    border: 1.5px solid rgba(255,255,255,0.25); /* Optional: soft border */
+    animation: flagFade 3s ease-in-out infinite alternate; /* Optional: fade animation */
+}
+
+@keyframes flagFade {
+    from { opacity: 0.85; }
+    to   { opacity: 0.55; }
+}
+
+.flag-color {
+    height: 33.33%;
+    width: 100%;
+}
+
+.saffron {
+    background-color: rgba(255, 153, 51, 0.75); /* Saffron with transparency */
+}
+
+.white {
+    background-color: rgba(255,255,255,0.7); /* White with transparency */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green {
+    background-color: rgba(19, 136, 8, 0.75); /* Green with transparency */
+}
+
+       
+.chakra-footer {
+    height: 40px;
+    width: 40px;
+    border: 1px solid var(--blue);
+    border-radius: 50%;
+    position: relative;
+    background: none;
+    opacity: 1;
+    animation: spin 10s linear infinite;
+    margin: 0 auto;
+}
+.chakra-footer .spoke {
+    position: absolute;
+    width: 1.5px;
+    height: 18px;
+    background-color: var(--blue);
+    top: 2px;
+    left: 50%;
+    transform-origin: bottom center;
+}
+        
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+         .flip-card {
+            perspective: 1000px;
+            height: 300px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        .modal-content {
+            animation: modalOpen 0.4s;
+        }
+        @keyframes modalOpen {
+            from {opacity: 0; transform: translateY(-50px)}
+            to {opacity: 1; transform: translateY(0)}
+        }
+
+    
+        
+        
+    </style>
+</head>
+<body >
+    <div class="container">
+        <div class="status" id="status"></div>
+        <audio id="bg-audio" loop>
+            <source src="material/voice.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Background elements -->
+    <div class="tricolor-bg"></div>
+    <div class="chakra"></div>
+    
+    <!-- Header -->
+    <header class="hero-section flex flex-col justify-center items-center text-white text-center px-4">
+        <div class="mb-6 flex items-center">
+            <div class="floating-flag">
+                <!-- <img src="https://www.greetingseveryday.com/wp-content/uploads/2017/07/Indian-Flag-3D-GIF.gif" align="center" alt="Tricolor flag of India with Ashoka Chakra" class="mx-auto w-64 mb-8"> -->
+            </div><br><br>
+            <div class="flag-logo mr-2"></div>
+                    <img src="https://static.vecteezy.com/system/resources/previews/011/380/619/non_2x/india-flag-green-orange-free-png.png" width="70" height="70">
+
+           &nbsp;   &nbsp;  <h1 class="text-4xl md:text-6xl font-bold font-sans">Indian Independence Day</h1>    &nbsp;    &nbsp;  <img src="https://static.vecteezy.com/system/resources/previews/011/380/619/non_2x/india-flag-green-orange-free-png.png" width="70" height="70">
+
+            <div class="flag-logo ml-2"></div>
+        </div>
+        <p class="text-xl md:text-2xl max-w-3xl mb-8">Celebrating 75+ Years of Freedom & The Brave Souls Who Made It Possible</p>
+        <div class="button-container">
+         <a href="https://drive.google.com/file/d/1NeonrDACbwRSCd9Vm4wpFtB1x75SQHFQ/view?usp=sharing"><button class="premium-btn" id="button">Explore History</button></a>
+        
+    </div>
+       
+    </header>
+    <br>
+    
+   
+    
+    <!-- Main content -->
+    <main class="container mx-auto px-4 py-12 max-w-6xl">
+        <!-- Timeline Section -->  
+        <section id="timeline" class="mb-20">
+    <h2 class="text-3xl font-bold text-center mb-12 relative">
+        <span class="relative z-10 px-4 bg-white inline-block">Journey to Freedom</span>
+        <span class="absolute h-1 bg-gray-200 w-full top-1/2 left-0 -z-1"></span>
+    </h2>
+    <div class="relative grid md:grid-cols-2 gap-8">
+        <!-- Timeline items -->
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(255,153,51,0.18); border-left: 5px solid #FF9933;">
+            <a href="https://drive.google.com/file/d/1Za86zuI0UoC5YjE9XqrT6kV_z0g1MGAU/view?usp=sharing">
+                <h3 class="text-xl font-bold text-orange-700 mb-2">1857: First War of Independence</h3>
+            </a>
+            <p>The Sepoy Mutiny marked the beginning of organized resistance against British rule, with leaders like Mangal Pandey becoming symbols of rebellion.</p>
+        </div>
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(255,153,51,0.18); border-right: 5px solid #FF9933;">
+            <a href="https://drive.google.com/file/d/1F8w6Zi5rtFrBLyQP_eUzXwpFBwLIg3Xh/view?usp=sharing">
+                <h3 class="text-xl font-bold text-orange-700 mb-2">1885: Indian National Congress Formed</h3>
+            </a>
+            <p>The INC was established, becoming the platform for the nationalist movement with leaders like Dadabhai Naoroji and Gopal Krishna Gokhale.</p>
+        </div>
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(255,255,255,0.7); border-left: 5px solid #3e5bd0;">
+            <a href="https://drive.google.com/file/d/1FqbwBq5X5M-MmCJelGPOQJDh6IPStPeQ/view?usp=sharing">
+                <h3 class="text-xl font-bold text-blue-700 mb-2">1919: Jallianwala Bagh Massacre</h3>
+            </a>
+            <p>The brutal killing of peaceful protestors in Amritsar became a turning point in national awakening against British rule.</p>
+        </div>
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(255,255,255,0.7); border-right: 5px solid #3e5bd0;">
+            <a href="https://drive.google.com/file/d/1_4CNdTM6VubhR7LizmYy-CQ4xP_MQHyY/view?usp=sharing">
+                <h3 class="text-xl font-bold text-blue-700 mb-2">1930: Dandi March</h3>
+            </a>
+            <p>Mahatma Gandhi led the Salt Satyagraha, challenging British salt laws and launching mass civil disobedience.</p>
+        </div>
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(19,136,8,0.18); border-left: 5px solid #138808;">
+            <a href="https://drive.google.com/file/d/1Z0ncfW3C7NR0iADwnpLMbCSqpJQL0Taq/view?usp=sharing">
+                <h3 class="text-xl font-bold text-green-700 mb-2">1942: Quit India Movement</h3>
+            </a>
+            <p>The "Do or Die" call by Gandhi sparked widespread protests across the country for immediate independence.</p>
+        </div>
+        <div class="timeline-item px-6 py-4 rounded-xl shadow-lg" style="background:rgba(19,136,8,0.18); border-right: 5px solid #138808;">
+            <a href="https://drive.google.com/file/d/1TWDWG5NtCpD6if7qyBG0iK4IDYqvNXCd/view?usp=sharing">
+                <h3 class="text-xl font-bold text-green-700 mb-2">1947: Independence Achieved</h3>
+            </a>
+            <p>On August 15, India gained independence after nearly 200 years of British rule, with Jawaharlal Nehru becoming the first Prime Minister.</p>
+        </div>
+    </div>
+</section>
+
+
+        
+        <!-- Freedom Fighters Section -->
+        <section id="fighters" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-12 relative">
+                <span class="relative z-10 px-4 bg-white inline-block" >Our Heroes of Freedom</span>
+                <span class="absolute h-1 bg-gray-200 w-full top-1/2 left-0 -z-1"></span>
+            </h2>
+            <a href="expo1.html" class="explore-button"><span>Explore</span></a><br><br>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Freedom fighter cards -->
+                  <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://image.shutterstock.com/image-vector/illustration-2nd-october-mahatma-gandhi-260nw-1801717795.jpg" alt="Mahatma Gandhi in white khadi, walking with stick during Dandi March" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">MHATAMA GANDHI</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Mahatma Gandhi</h3><br><br>
+                    <p class="text-orange-600 font-semibold mb-3">"Do or Die"</p>
+                        <p class="text-gray-600">Father of the Nation, led non-violent movements like Dandi March and Quit India Movement that defined India's freedom struggle.</p>
+                                                       </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://www.shutterstock.com/image-vector/indian-republic-day-celebration-tricolor-600nw-2043411884.jpg" alt="Bhagat Singh in hat, young revolutionary holding Indian flag" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">BHAGAT SINGH</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Bhagat singh</h3><br><br>
+                    <p class="text-orange-600 font-semibold mb-3">"Inquilab Zindabad!"</p>
+                        <p class="text-gray-600">Revolutionary who sacrificed his life at 23, inspired youth with his patriotism and fearlessness against British rule.</p>
+                                                  </div>
+                        </div>
+                    </div>
+                </div>
+                 
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://www.shutterstock.com/image-vector/illustration-indian-nation-hero-freedom-260nw-1746219521.jpg" alt="Rani Laxmi Bai on horseback with sword, dressed as warrior queen" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">BALGANGADHAR TILAK </h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Balgangadhar Tilak</h3><br><br>
+                     <p class="text-orange-600 font-semibold mb-3">"Swaraj Ha Majha Janamasidha Hakk Hai ani to mi Milvnarch"</p>
+                        <p class="text-gray-600">a prominent leader of India’s freedom struggle and a pioneer of Indian nationalism. He is remembered for his call for Swaraj.</p>
+                                              </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://image.shutterstock.com/shutterstock/photos/2102797312/display_1500/stock-vector-freedom-fighter-subhash-chandra-bose-pride-of-india-2102797312.jpg" alt="Subhash Chandra Bose in military uniform with strong determined expression" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">SUBHASHCHANDRA BOSE </h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Subhash Chandra Bose</h3><br><br>
+                     <p class="text-orange-600 font-semibold mb-3">"Swaraj Ha Majha Janamasidha Hakk Hai ani to mi Milvnarch"</p>
+                        <p class="text-gray-600">a prominent leader of India’s freedom struggle and a pioneer of Indian nationalism. He is remembered for his call for Swaraj.</p>
+                                              </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://www.shutterstock.com/image-vector/vector-illustration-31st-october-national-260nw-1842372082.jpg" alt="Sardar Patel in white attire with determined and serious expression" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">VALLABHBHAI PATEL</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Sardar Vallabhbhai Patel</h3><br><br>
+                    <p class="text-orange-600 font-semibold mb-3">"Ek Bharat Shreshtha Bharat"</p>
+                        <p class="text-gray-600">The Iron Man of India who united 562 princely states to form modern India after independence.</p>
+                                         </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card w-80">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white-600 rounded-lg p-6 flex flex-col items-center justify-center">
+                        <img src="https://images.news9live.com/wp-content/uploads/2024/02/FTzrFgNaAAAZb65.jpg" alt="Dr. Ambedkar in black coat with books, looking thoughtful and determined" class="w-full h-full object-cover">
+
+                            <h3 class="text-xl font-bold text-red">VIR SAVARKAR</h3>
+                        </div>
+                        <div class="flip-card-back bg-white rounded-lg p-6 flex items-center justify-center">
+                            <div class="flex flex-col items-center">
+                               <h3 class="text-xl font-bold mb-2">Vinayak Damodar Savarkar</h3><br><br>
+                    <p class="text-orange-600 font-semibold mb-3">“Oh, Motherland, sacrifice for you is like life; living without you is death.”
+                    </p>
+                        <p class="text-gray-600">was an Indian ideologue, politicial activist, and writer. Savarkar developed the Hindu nationalist political ideology of Hindutva while confined at Ratnagiri in 1922.</p>
+                                   </div>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </section>
+        
+        
+    <!-- Famous Slogans Section -->
+    <section class="slogan-slider" >
+        <div class="container mx-auto px-4 py-12">
+            <h2 class="section-title">Echoes of Freedom</h2>
+           <!-- <div class="divider"></div> -->
+            <p class="subtitle">The powerful slogans that ignited the flames of independence across the nation.</p><br>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="slogan-slide">
+                    <p class="slogan-text">"Swaraj is my birthright and I shall have it!"</p>
+                    <p class="slogan-author">- Bal Gangadhar Tilak</p>
+                </div>
+                <div class="slogan-slide">
+                    <p class="slogan-text">"Give me blood and I will give you freedom!"</p>
+                    <p class="slogan-author">- Netaji Subhash Chandra Bose</p>
+                </div>
+                <div class="slogan-slide">
+                    <p class="slogan-text">"Inquilab Zindabad!"</p>
+                    <p class="slogan-author">- Bhagat Singh</p>
+                </div>
+                <div class="slogan-slide">
+                    <p class="slogan-text">"Sarfaroshi ki tamanna ab hamare dil mein hai..."</p>
+                    <p class="slogan-author">- Ram Prasad Bismil</p>
+                </div>
+                <div class="slogan-slide">
+                    <p class="slogan-text">"Simon Go Back!"</p>
+                    <p class="slogan-author">- Lala Lajpat Rai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br>
+   
+       <!-- National Anthem Section -->
+<section class="national-anthem-container w-full py-16">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-white">Jana Gana Mana</h2>
+        <p class="max-w-2xl mx-auto text-lg text-center text-white/80 mb-8">The national anthem of India, composed by Rabindranath Tagore, was first sung at the Calcutta Session of the Indian National Congress on December 27, 1911.</p>
+        
+        <div class="max-w-3xl mx-auto bg-white/20 p-6 md:p-8 rounded-xl backdrop-blur-sm">
+            <div class="text-center mb-6">
+                <button id="playAnthem" class="bg-white text-indigo-900 px-6 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all shadow-lg">
+                    ▶ Play National Anthem
+                </button>
+                <audio id="anthemAudio" src="material/jangan.mp3.m4a"></audio>
+            </div>
+            <div class="text-white font-semibold text-lg md:text-xl text-center leading-relaxed">
+                <p class="mb-3"><span class="word">Jana-gana-mana-adhinayaka,</span> <span class="word">jaya</span> <span class="word">he</span></p>
+                <p class="mb-3"><span class="word">Bharata-bhagya-vidhata</span></p>
+                <p class="mb-3"><span class="word">Punjab-Sindh-Gujarat-Maratha</span></p>
+                <p class="mb-3"><span class="word">Dravida-Utkala-Banga</span></p>
+                <p class="mb-3"><span class="word">Vindhya-Himachala-Yamuna-Ganga</span></p>
+                <p class="mb-3"><span class="word">Uchchala-Jaladhi-taranga</span></p>
+                <p class="mb-3"><span class="word">Tava</span> <span class="word">shubha</span> <span class="word">name</span> <span class="word">jage</span></p>
+                <p class="mb-3"><span class="word">Tava</span> <span class="word">shubha</span> <span class="word">ashish</span> <span class="word">maange</span></p>
+                <p class="mb-3"><span class="word">Gahe</span> <span class="word">tava</span> <span class="word">jaya-gatha</span></p>
+                <p class="mb-3"><span class="word">Jana-gana-mangala-dayaka</span> <span class="word">jaya</span> <span class="word">he</span></p>
+                <p class="mb-3"><span class="word">Bharata-bhagya-vidhata</span></p>
+                <p class="mb-4 mt-2"><span class="word">Jaya</span> <span class="word">he,</span> <span class="word">Jaya</span> <span class="word">he,</span> <span class="word">Jaya</span> <span class="word">he</span></p>
+                <p><span class="word">Jaya</span> <span class="word">Jaya</span> <span class="word">Jaya,</span> <span class="word">Jaya</span> <span class="word">he!</span></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="nation" style="min-height:600px;">
+    
+    <iframe src="try.html" width="100%" height="600" style="border:none; border-radius:18px; box-shadow:0 4px 24px rgba(0,0,0,0.08);" title="Tribute to Unsung Heroes"></iframe>
+</section>        
+         
+
+      
+        <!-- Celebrations Section -->
+    <section class="container mx-auto px-4 py-12">
+       <a href="footer1.html"> <h2 class="section-title"><B style="color: red;">♥</B>CELEBRATIONS IN INDIA <B style="color: red;">♥</B></h2></a>
+           <!-- <div class="divider"></div> -->
+            <p class="subtitle">From the first Independence Day to the present, India celebrates its freedom with pride and patriotism..</p>        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+            <!-- Celebration 1 -->
+           
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <div class="flag-logo mr-2"></div>
+                        Indian Independence
+                    </h3>
+                    <p class="text-gray-400">Celebrating the sacrifices and achievements that shaped our nation's destiny.</p>
+                </div>
+               
+                <div><CENTER><H1 style="color: #f97316;">---- JAI HIND ----</H1></CENTER><BR>
+                    <div>
+                        <center><img src="https://static.vecteezy.com/system/resources/previews/021/194/128/original/india-map-outline-icon-alpha-channel-country-with-national-flag-png.png" width="400" height="400"></center>
+                    </div>
+
+      
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">On This Day</h3>
+                    <p class="text-gray-400">August 15, 1947 - The day India awoke to "life and freedom" as the British rule ended after nearly 200 years.</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>Jai Hind! - A tribute to India's freedom struggle and heroes</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // ...existing code...
+
+
+
+const playBtn = document.getElementById('playAnthem');
+const audio = document.getElementById('anthemAudio');
+const words = document.querySelectorAll('.word');
+const bgAudio = document.getElementById('bg-audio');
+let animTimeouts = [];
+let isPlaying = false;
+let bgMusicStarted = false;
+
+// Helper to reset all words
+function resetWords() {
+    words.forEach(w => {
+        w.className = 'word';
+    });
+}
+
+// Animate words in sequence
+function animateWords() {
+    resetWords();
+    animTimeouts.forEach(t => clearTimeout(t));
+    animTimeouts = [];
+    let delay = 0;
+    const colorStep = 500; // ms for each color
+    words.forEach((word, i) => {
+        // Orange
+        animTimeouts.push(setTimeout(() => {
+            word.classList.add('active', 'color-1');
+        }, delay));
+        // White
+        animTimeouts.push(setTimeout(() => {
+            word.classList.replace('color-1', 'color-2');
+        }, delay + colorStep));
+        // Green
+        animTimeouts.push(setTimeout(() => {
+            word.classList.replace('color-2', 'color-3');
+        }, delay + colorStep * 2));
+        delay += colorStep * 2; // Next word starts after previous finishes green
+    });
+}
+
+// --- Background music logic ---
+
+function tryPlayBgMusic() {
+    if (!bgMusicStarted) {
+        bgAudio.volume = 0.5; // Optional: lower volume
+        bgAudio.play().then(() => {
+            bgMusicStarted = true;
+        }).catch(() => {
+            // Autoplay might be blocked, will try again on next interaction
+        });
+    }
+}
+
+// Play bg music on first user interaction (mousemove/touch/click)
+['mousemove', 'touchstart', 'click'].forEach(evt => {
+    window.addEventListener(evt, tryPlayBgMusic, { once: true });
+});
+
+// Pause bg music when anthem starts, resume when anthem ends/paused
+function pauseBgMusic() {
+    if (!bgAudio.paused) bgAudio.pause();
+}
+function resumeBgMusic() {
+    if (bgMusicStarted && bgAudio.paused) bgAudio.play().catch(() => {});
+}
+
+// Play/Pause logic for anthem
+playBtn.addEventListener('click', function() {
+    if (audio.paused) {
+        pauseBgMusic();
+        audio.play();
+        playBtn.textContent = '❚❚ Pause National Anthem';
+        isPlaying = true;
+        animateWords();
+    } else {
+        audio.pause();
+        playBtn.textContent = '▶ Play National Anthem';
+        isPlaying = false;
+        resetWords();
+        animTimeouts.forEach(t => clearTimeout(t));
+        resumeBgMusic();
+    }
+});
+
+// When anthem audio ends, reset and resume bg music
+audio.addEventListener('ended', () => {
+    playBtn.textContent = '▶ Play National Anthem';
+    isPlaying = false;
+    resetWords();
+    animTimeouts.forEach(t => clearTimeout(t));
+    resumeBgMusic();
+});
+
+// If user pauses anthem via browser controls, resume bg music
+audio.addEventListener('pause', () => {
+    if (isPlaying) {
+        playBtn.textContent = '▶ Play National Anthem';
+        isPlaying = false;
+        resetWords();
+        animTimeouts.forEach(t => clearTimeout(t));
+        resumeBgMusic();
+    }
+});
+
+// Pause bg music if anthem starts by any means
+audio.addEventListener('play', pauseBgMusic);
+
+// ...rest of your script (slogans, countdown, chakra, etc.)...
+// ...existing code...
+
+        // ...existing code...
+
+
+// });
+
+
+    
+     const slogans = [
+        { text: "Swaraj is my birthright and I shall have it!", author: "- Bal Gangadhar Tilak" },
+        { text: "Give me blood and I will give you freedom!", author: "- Netaji Subhash Chandra Bose" },
+        { text: "Inquilab Zindabad!", author: "- Bhagat Singh" },
+        { text: "Sarfaroshi ki tamanna ab hamare dil mein hai...", author: "- Ram Prasad Bismil" },
+        { text: "Simon Go Back!", author: "- Lala Lajpat Rai" }
+    ];
+
+    let currentIndex = 0;
+
+    function showSlogan() {
+        const sloganText = document.querySelector('.slogan-text');
+        const sloganAuthor = document.querySelector('.slogan-author');
+
+        // Update the text and author
+        sloganText.textContent = slogans[currentIndex].text;
+        sloganAuthor.textContent = slogans[currentIndex].author;
+
+
+
+        // Move to the next slogan
+        currentIndex = (currentIndex + 1) % slogans.length;
+    }
+
+    // Initial call to show the first slogan
+    showSlogan();
+
+    // Change slogan every 8 seconds
+    setInterval(showSlogan, 4000);
+
+    //figehters life shows
+        function showLife(fighter) {
+            // Stop any ongoing speech before showing the life description
+            window.speechSynthesis.cancel();
+
+            let lifeDescription = '';
+            switch (fighter) {
+                case 'Mahatma Gandhi':
+                    lifeDescription = "Mahatma Gandhi was the leader of the Indian independence movement against British rule, known for his philosophy of non-violence.";
+                    break;
+                case 'Bhagat Singh':
+                    lifeDescription = "Bhagat Singh was a prominent revolutionary who played a crucial role in the Indian independence movement. He was known for his fearless attitude and his ultimate sacrifice at the young age of 23.";
+                    break;
+                case 'Bal Gangadhar Tilak':
+                    lifeDescription = "Bal Gangadhar Tilak was a freedom fighter and a prominent leader of the Indian independence movement, known for his slogan 'Swaraj is my birthright'.";
+                    break;
+                case 'Subhash Chandra Bose':
+                    lifeDescription = "Subhash Chandra Bose was a nationalist leader who founded the Indian National Army and advocated for armed struggle against British rule.";
+                    break;
+                case 'Sardar Vallabhbhai Patel':
+                    lifeDescription = "Sardar Vallabhbhai Patel, known as the Iron Man of India, played a key role in the unification of India post-independence.";
+                    break;
+                case 'Dr. B.R. Ambedkar':
+                    lifeDescription = "Dr. B.R. Ambedkar was the principal architect of the Indian Constitution and a champion of social justice and equality.";
+                    break;
+                default:
+                    lifeDescription = "Information not available.";
+            }
+            alert(lifeDescription);
+        }
+
+         
+
+
+    </script>
+</body>
+</html>
